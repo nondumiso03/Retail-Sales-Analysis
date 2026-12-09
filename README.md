@@ -15,7 +15,7 @@ The purpose of the project is to extract meaningful insights from sales data tha
 - Use quantitative analysis to support data-driven business decisions
 
 ## Dataset used ##
-- excel dataset 
+- <a href="https://github.com/nondumiso03/Retail-Sales-Analysis/blob/main/Retail_Sales_Data.xlsx">Dataset</a>
 
 ## Tools and Technologies
 
