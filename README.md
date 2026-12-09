@@ -66,7 +66,7 @@ Methods included:
 7. Which products have the lowest sales performance?
 8. What patterns can be identified in customer purchasing behaviour?
 9. SQL querying results <a href="https://github.com/nondumiso03/Retail-Sales-Analysis/blob/main/retail_sales_queries.sql">SQL_Querying</a> and <a href="https://github.com/nondumiso03/Retail-Sales-Analysis/blob/main/top_customers.png">View Results</a>
-10. Dashboard interaction <a href="https://github.com/nondumiso03/Retail-Sales-Analysis/blob/main/retail-dashboard.png>View Dashboard</a>
+10. Dashboard interaction <a href="https://github.com/nondumiso03/Retail-Sales-Analysis/blob/main/retail-dashboard.png">View Dashboard</a>
    
 
 ## Project Insights ##
