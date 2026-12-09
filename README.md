@@ -65,7 +65,9 @@ Methods included:
 6. Which periods recorded the highest sales?
 7. Which products have the lowest sales performance?
 8. What patterns can be identified in customer purchasing behaviour?
-9. Dashboard interaction 
+9. SQL querying results <a href="https://github.com/nondumiso03/Retail-Sales-Analysis/blob/main/top_customers.png"> SQL_results</a>
+10. Dashboard interaction
+   
 
 ## Project Insights ##
 
