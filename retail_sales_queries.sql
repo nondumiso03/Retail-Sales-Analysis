@@ -3,6 +3,7 @@ SELECT *
 FROM retail_sales_data
 LIMIT 10;
 
+--Comfirm number of records/rows
 SELECT COUNT(*)
 FROM retail_sales_data;
 
