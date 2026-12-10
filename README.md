@@ -22,7 +22,7 @@ The purpose of the project is to extract meaningful insights from sales data tha
 - **PostgreSQL:** Database management and data analysis
 - **SQL:** Data querying, filtering, aggregation and calculations
 - **pgAdmin:** Database administration and SQL query execution
-- **Microsoft Excel:** Data preparation, data cleaning, data validation, and organising datasets for analysis.
+- **Microsoft Excel:** Data preparation, data cleaning, data validation and organising datasets for analysis.
 - **Microsoft Power BI:** Data transformation, data modelling, DAX calculations, KPI development and interactive dashboard creation to analyse and visualise retail sales performance. 
 
 ## Data Analysis Process
