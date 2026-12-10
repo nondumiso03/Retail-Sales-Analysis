@@ -36,7 +36,7 @@ The purpose of the project is to extract meaningful insights from sales data tha
 
 ### 2. Exploratory Data Analysis (EDA)
 
-Used SQL queries to explore the dataset and understand its characteristics.
+Used <a href="https://github.com/nondumiso03/Retail-Sales-Analysis/blob/main/retail_sales_queries.sql">SQL queries</a> to explore the dataset and understand its characteristics.
 
 Analysis included:
 - Examining the number of transactions
@@ -66,7 +66,7 @@ Methods included:
 6. Which periods recorded the highest sales?
 7. Which products have the lowest sales performance?
 8. What patterns can be identified in customer purchasing behaviour?
-9. SQL querying results <a href="https://github.com/nondumiso03/Retail-Sales-Analysis/blob/main/retail_sales_queries.sql">SQL_Querying</a> and <a href="https://github.com/nondumiso03/Retail-Sales-Analysis/blob/main/top_customers.png">View Results</a>
+9. SQL querying results <a href="https://github.com/nondumiso03/Retail-Sales-Analysis/blob/main/top_customers.png">View Results</a>
 10. Dashboard interaction <a href="https://github.com/nondumiso03/Retail-Sales-Analysis/blob/main/retail-dashboard.png">View Dashboard</a>
    
 
